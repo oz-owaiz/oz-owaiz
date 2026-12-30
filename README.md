@@ -2,9 +2,9 @@
 
 # 👋 About Me
 
-### Data Analyst | SQL • Power BI • Python
+### Machine Learning • Data Analytics | Python • SQL • Power BI
 
-I am a **Data Analytics professional and aspiring Machine Learning Engineer** focused on developing practical skills in Python, SQL, Data Analysis, and Machine Learning through hands-on projects and continuous learning.
+I am an aspiring **Machine Learning Engineer and Data Analytics professional** focused on developing practical skills in Python, SQL, Data Analysis, and Machine Learning through hands-on projects and continuous learning.
 
 With an academic background in Electrical Engineering, an MBA in Project Management, and over 9 years of professional experience in engineering and technical project delivery, I bring a combination of analytical thinking, technical problem-solving, and project-oriented experience to my transition into the data and AI field.
 
