@@ -21,7 +21,7 @@ My current focus is on applying data science and machine learning concepts to re
 ### 💻 Technical Skills & Areas of Focus
 
 - **Programming:** Python
-- **Data Analysis:** Pandas, NumPy, Data Cleaning, Exploratory Data Analysis (EDA)
+- **Data Analysis:** Pandas, NumPy, Data Cleaning, Exploratory Data Analysis (EDA), Matplotlib, Seaborn
 - **Databases:** SQL, MySQL, Data Retrieval, Aggregations, Subqueries, Window Functions
 - **Business Intelligence & Data Visualization:** Power BI, Interactive Dashboards, KPI Cards, Charts, Slicers, Data Visualization
 - **Machine Learning:** Regression, Classification, Feature Engineering, Model Evaluation, Scikit-learn
@@ -39,6 +39,8 @@ My current focus is on applying data science and machine learning concepts to re
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 
 **Development Tools & Software**
 
